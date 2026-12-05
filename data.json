@@ -1,6 +1,20 @@
 {
-  "bote": "17 millones €",
+  "bote": "23 millones €",
   "sorteos": [
+    {
+      "fecha": "Vie 4 dic 2026",
+      "nums": [
+        16,
+        22,
+        23,
+        42,
+        49
+      ],
+      "stars": [
+        1,
+        5
+      ]
+    },
     {
       "fecha": "Mar 1 dic 2026",
       "nums": [
@@ -406,23 +420,13 @@
         4,
         5
       ]
-    },
-    {
-      "fecha": "Vie 21 ago 2026",
-      "nums": [
-        25,
-        35,
-        45,
-        46,
-        50
-      ],
-      "stars": [
-        4,
-        8
-      ]
     }
   ],
   "topPares": [
+    {
+      "par": "23-49",
+      "c": 2
+    },
     {
       "par": "23-25",
       "c": 2
@@ -458,12 +462,8 @@
     {
       "par": "5-7",
       "c": 2
-    },
-    {
-      "par": "7-15",
-      "c": 2
     }
   ],
   "fuente": "lottoland.com",
-  "actualizado": "2/12/2026"
+  "actualizado": "5/12/2026"
 }
