@@ -1,6 +1,20 @@
 {
-  "bote": "93 millones €",
+  "bote": "108 millones €",
   "sorteos": [
+    {
+      "fecha": "Vie 1 ene 2027",
+      "nums": [
+        11,
+        20,
+        24,
+        40,
+        49
+      ],
+      "stars": [
+        2,
+        10
+      ]
+    },
     {
       "fecha": "Mar 29 dic 2026",
       "nums": [
@@ -406,23 +420,13 @@
         4,
         5
       ]
-    },
-    {
-      "fecha": "Vie 18 sep 2026",
-      "nums": [
-        4,
-        25,
-        30,
-        32,
-        33
-      ],
-      "stars": [
-        4,
-        5
-      ]
     }
   ],
   "topPares": [
+    {
+      "par": "11-20",
+      "c": 2
+    },
     {
       "par": "6-7",
       "c": 2
@@ -458,12 +462,8 @@
     {
       "par": "21-43",
       "c": 2
-    },
-    {
-      "par": "4-17",
-      "c": 2
     }
   ],
   "fuente": "lottoland.com",
-  "actualizado": "30/12/2026"
+  "actualizado": "2/1/2027"
 }
